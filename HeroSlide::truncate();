@@ -1,0 +1,46 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8384
+    [34mall[39m: [
+      [34;4mApp\Models\HeroSlide[39;24m {#8387
+        [34mid[39m: [35m1[39m,
+        [34mtitle[39m: [36mnull[39m,
+        [34mtag[39m: [32m"[39m[32miPhone 17e[39m[32m"[39m,
+        [34mimg[39m: [32m"[39m[32m/images/hero1.png[39m[32m"[39m,
+        [34mcaption[39m: [32m"[39m[32miPhone 17e: Apple's Most Affordable A19-Powered iPhone Yet[39m[32m"[39m,
+      },
+      [34;4mApp\Models\HeroSlide[39;24m {#8388
+        [34mid[39m: [35m4[39m,
+        [34mtitle[39m: [36mnull[39m,
+        [34mtag[39m: [32m"[39m[32miPhone 17e[39m[32m"[39m,
+        [34mimg[39m: [32m"[39m[32m/images/hero1.png[39m[32m"[39m,
+        [34mcaption[39m: [32m"[39m[32miPhone 17e: Apple's Most Affordable A19-Powered iPhone Yet[39m[32m"[39m,
+      },
+      [34;4mApp\Models\HeroSlide[39;24m {#8389
+        [34mid[39m: [35m2[39m,
+        [34mtitle[39m: [32m"[39m[32mHello, Neo.[39m[32m"[39m,
+        [34mtag[39m: [36mnull[39m,
+        [34mimg[39m: [32m"[39m[32m/images/hero2.png[39m[32m"[39m,
+        [34mcaption[39m: [32m"[39m[32mMacBook Neo: The Perfect Balance Between Power and Price[39m[32m"[39m,
+      },
+      [34;4mApp\Models\HeroSlide[39;24m {#8390
+        [34mid[39m: [35m5[39m,
+        [34mtitle[39m: [32m"[39m[32mHello, Neo.[39m[32m"[39m,
+        [34mtag[39m: [36mnull[39m,
+        [34mimg[39m: [32m"[39m[32m/images/hero2.png[39m[32m"[39m,
+        [34mcaption[39m: [32m"[39m[32mMacBook Neo: The Perfect Balance Between Power and Price[39m[32m"[39m,
+      },
+      [34;4mApp\Models\HeroSlide[39;24m {#8309
+        [34mid[39m: [35m3[39m,
+        [34mtitle[39m: [32m"[39m[32mCHOOSING THE RIGHT PROJECTOR[39m[32m"[39m,
+        [34mtag[39m: [36mnull[39m,
+        [34mimg[39m: [32m"[39m[32m/images/projector.png[39m[32m"[39m,
+        [34mcaption[39m: [32m"[39m[32mProjectors are More Popular than Ever Now – Here's Why[39m[32m"[39m,
+      },
+      [34;4mApp\Models\HeroSlide[39;24m {#8308
+        [34mid[39m: [35m6[39m,
+        [34mtitle[39m: [32m"[39m[32mCHOOSING THE RIGHT PROJECTOR[39m[32m"[39m,
+        [34mtag[39m: [36mnull[39m,
+        [34mimg[39m: [32m"[39m[32m/images/projector.png[39m[32m"[39m,
+        [34mcaption[39m: [32m"[39m[32mProjectors are More Popular than Ever Now – Here's Why[39m[32m"[39m,
+      },
+    ],
+  }

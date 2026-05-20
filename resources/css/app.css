@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Global dark mode text colors — applies to everything */
+html.dark body {
+    background-color: #030712; /* gray-950 */
+    color: #f3f4f6; /* gray-100 */
+}
+
+html.dark body a {
+    color: #e5e7eb; /* gray-200 */
+}
+
+html.dark body p,
+html.dark body h1,
+html.dark body h2,
+html.dark body h3,
+html.dark body h4,
+html.dark body h5,
+html.dark body h6,
+html.dark body span,
+html.dark body li,
+html.dark body td,
+html.dark body th,
+html.dark body label {
+    color: #f3f4f6; /* gray-100 */
+}
+
+html.dark body .text-gray-900 { color: #f3f4f6 !important; }
+html.dark body .text-gray-800 { color: #e5e7eb !important; }
+html.dark body .text-gray-700 { color: #d1d5db !important; }
+html.dark body .text-gray-600 { color: #9ca3af !important; }
+html.dark body .text-gray-500 { color: #6b7280 !important; }
+
+/* Background overrides */
+html.dark body .bg-white      { background-color: #111827 !important; } /* gray-900 */
+html.dark body .bg-gray-50    { background-color: #1f2937 !important; } /* gray-800 */
+html.dark body .bg-gray-100   { background-color: #111827 !important; } /* gray-900 */
+html.dark body .bg-gray-200   { background-color: #1f2937 !important; } /* gray-800 */
+
+/* Border overrides */
+html.dark body .border-gray-100 { border-color: #374151 !important; } /* gray-700 */
+html.dark body .border-gray-200 { border-color: #374151 !important; } /* gray-700 */
+html.dark body .border-gray-300 { border-color: #4b5563 !important; } /* gray-600 */
+
+/* Card / box shadows */
+html.dark body .shadow,
+html.dark body .shadow-md,
+html.dark body .shadow-lg {
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+}

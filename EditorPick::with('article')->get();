@@ -1,0 +1,15 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8280
+    [34mall[39m: [
+      [34;4mApp\Models\YoutubeVideo[39;24m {#8281
+        [34mid[39m: [35m2[39m,
+        [34myoutube_id[39m: [32m"[39m[32mRDXO8wew38VM8[39m[32m"[39m,
+        [34mtitle[39m: [32m"[39m[32mMillionare[39m[32m"[39m,
+        [34mchannel[39m: [32m"[39m[32mt series[39m[32m"[39m,
+        [34mavatar[39m: [32m"[39m[32mhttps://www.youtube.com/@tseries[39m[32m"[39m,
+        [34msort_order[39m: [35m0[39m,
+        [34mis_active[39m: [35m1[39m,
+        [34mcreated_at[39m: [32m"[39m[32m2026-05-13 06:44:45[39m[32m"[39m,
+        [34mupdated_at[39m: [32m"[39m[32m2026-05-13 06:44:45[39m[32m"[39m,
+      },
+    ],
+  }
